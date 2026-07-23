@@ -1,3 +1,10 @@
+## 7.42.0 (Unreleased)
+
+
+IMPROVEMENTS:
+* dataproc: added `confidential_instance_type` to `google_dataproc_cluster` resource. ([#28371](https://github.com/hashicorp/terraform-provider-google/pull/28371))
+
+
 ## 7.41.0 (Unreleased)
 
 ## 7.40.0 (July 14, 2026)
